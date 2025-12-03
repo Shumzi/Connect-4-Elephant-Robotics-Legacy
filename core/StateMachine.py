@@ -65,7 +65,7 @@ class StateMachine:
         self.context: AppSharedMem = context
         self.commu: Communicator = communicator
         self.winner = None
-        self.robot_first = self.context.robot_first
+        # self.robot_first = self.context.robot_first
 
     # Method to move to the next state
     def next_state(self):

@@ -86,7 +86,7 @@ class AppSharedMem:
         self.wait: int | None = None
 
         # arm
-        self.arm = ArmInterface('COM4', 115200)# | None = None
+        self.arm = ArmInterface('COM11', 115200)# | None = None
 
 
 # Class for handling camera operations in a separate thread
